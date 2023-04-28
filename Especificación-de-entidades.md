@@ -2,4 +2,9 @@
 
 Se identificaron las siguientes entidades:
 
-Suministro
+## Suministro
+Código  
+Descripción  
+Cantidad disponible  
+Nombre  
+Estado  
