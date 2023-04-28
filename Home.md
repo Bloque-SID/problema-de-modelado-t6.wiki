@@ -11,4 +11,6 @@ Para llevar a cabo las reparaciones por encargo de los dispositivos, se necesita
 ## Inventario de herramientas y suministros:
 Este inventario se actualiza cuando varía la cantidad de insumos disponibles, ya sea por compras, usos, o desgaste. Luego de recibir los suministros por parte de los proveedores, se guarda de cada insumo: el nombre, código, estado (Buen estado, dañado), descripción, cantidad disponible. Los insumos se catalogan por categorías a criterio de la empresa.
 
+Como incentivo para atraer más clientes, el dueño está pensando en hacer un sistema de sorteo de membresías, las cuales tendrán 3 categorías con distintos beneficios: la membresía de oro le otorga al titular descuentos del 15% en todos sus servicios. La membresía de plata le otorga al titular un descuento del 8% en todos los servicios de ReparaTodo. La membresía de bronce le otorga al titular un descuento del 5%.
+
 El anterior ejemplo es original de los estudiantes
