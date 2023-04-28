@@ -23,6 +23,6 @@ Ante el reto de hacer 50 inserts por cada tabla, decidimos usar 2 métodos disti
   
 [Foto proceso]
   
-De modo que las salidas proporcionadas por el programa las usamos para generar los inserts por medio de otro sitio web, el cual retorna instrucciones de inserts a las tablas a partir de datos proporcionados en forma de tabla.
+De modo que las salidas proporcionadas por el programa las usamos para generar la inserción de los datos por medio de otro sitio web, el cual retorna instrucciones de inserts a partir de datos proporcionados en forma de tabla.
 
 Link de sitio web auxiliar: https://tableconvert.com/sql-generator
