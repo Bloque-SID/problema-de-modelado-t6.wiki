@@ -35,6 +35,30 @@ Esta entidad débil representa el dispositivo que posee el cliente que asiste al
 - Marca de dispositivo
 - Averías
 
+## Membresías
+Esta entidad débil representa el tipo de membresía que tiene un cliente. Esta membresía no puede ser comprada, por lo que no tiene un valor de costo. Por ende su único atributo (el cual varía entre Oro, Plata, Bronce) es:
+- Tipo de membresía.
 
+## Servicio
+Esta entidad **principal** representa cada uno de los servicios que ofrece ReparaTodo en su catálogo. Este servicio tiene los siguientes atributos:
+
+- Id del servicio (Clave primaria)
+- costo
+
+## Tipo de servicio
+Esta entidad *secundaria* complementa la entidad Servicio y representa el tipo de servicio que ofrece el local. Sus atributos son los siguientes:
+
+- Código de tipo de servicio (Clave primaria)
+- Nombre del tipo de servicio
+
+## Proveedor:
+Esta entidad representa cada una de las empresas que abastecen a ReparaTodo de herramientas y repuestos. Sus atributos son los siguientes:
+- NIT de proveedor (Clave primaria)
+- Número de cuenta de proveedor
+- Dirección de proveedor
+- Numero telefónico
+- Ciudad
+
+#Resumen de Entidades:
 
 
