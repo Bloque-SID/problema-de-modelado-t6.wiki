@@ -21,7 +21,7 @@ Esta entidad *secundaria* representa la clasificación que la empresa hace de su
 ## Cliente
 Esta entidad **primaria** representa los clientes que poseen un dispositivo que requiere de reparaciones. Sus atributos son los siguientes:
 
-- Identificación
+- Identificación (Clave primaria)
 - Dirección de domicilio
 - Nombre completo
 - Teléfono
@@ -30,19 +30,19 @@ Esta entidad **primaria** representa los clientes que poseen un dispositivo que 
 ## Dispositivo
 Esta entidad débil representa el dispositivo que posee el cliente que asiste al local por una avería. Sus atributos son los siguientes:
 
-- Número de serie
+- Número de serie (Clave primaria)
 - Modelo de dispositivo
 - Marca de dispositivo
 - Averías
 
-## Membresías
+## Membresía
 Esta entidad débil representa el tipo de membresía que tiene un cliente. Esta membresía no puede ser comprada, por lo que no tiene un valor de costo. Por ende su único atributo (el cual varía entre Oro, Plata, Bronce) es:
 - Tipo de membresía.
 
 ## Servicio
 Esta entidad **principal** representa cada uno de los servicios que ofrece ReparaTodo en su catálogo. Este servicio tiene los siguientes atributos:
 
-- Id del servicio (Clave primaria)
+- Código del servicio (Clave primaria)
 - costo
 
 ## Tipo de servicio
@@ -59,6 +59,20 @@ Esta entidad representa cada una de las empresas que abastecen a ReparaTodo de h
 - Numero telefónico
 - Ciudad
 
-#Resumen de Entidades:
+# Resumen de Entidades:
+La siguiente tabla resume las entidades y representa sus relaciones con otras entidades mediante la columna "Claves secundarias". De esta forma se completa la información para cada entidad y se estructura el modelo.
+
+| Entidad | Clave primaria | Claves foráneas |
+|----------|----------|----------|
+| Suministro    |  Código suministro | Código Membresía   |
+| Categoría    | Código categoría   | Cell 6   |
+| Cliente   | Identificación civil   | Cell 9   |
+| Dispositivo| Numero de serie  | Cell 9   |
+| Membresía |    | Cell 9   |
+| Servicio| Código servicio  | Cell 9   |
+| Tipo de Servicio | Código tipo   | Cell 9   |
+| Proveedor | NIT   | Cell 9   |
+
+
 
 
