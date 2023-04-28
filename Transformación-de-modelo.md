@@ -1,4 +1,6 @@
 # Pasos del algoritmo de transformación
+
+El link del proceso paso a paso de este algoritmo se encuentra en el siguiente enlace: https://drive.google.com/file/d/1XK_hh0UOw_XtBb0LU6E4now-j5no_e65/view?usp=sharing  
 ## Paso 0
 ![ReparaTodo - Grupo 6-Version 3 (Paso 0) drawio](https://user-images.githubusercontent.com/93087966/235148196-33e289b3-b1c6-468e-9046-4b2a7936655e.png)
 
@@ -24,5 +26,5 @@
 ![ReparaTodo - Grupo 6-Versión 8 (Paso 6) drawio](https://user-images.githubusercontent.com/93087966/235149088-26ccf1e6-4f6d-4893-9f2b-e761da0ddd7f.png)
 
 
-## Resultado
+# Resultado final
 ![ReparaTodo - Grupo 6-Versión final (Reorganización) drawio](https://user-images.githubusercontent.com/93087966/235149234-6f766e8b-1f29-499d-ac4e-4c395f138f52.png)
