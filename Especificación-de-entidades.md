@@ -52,7 +52,7 @@ Esta entidad *secundaria* complementa la entidad Servicio y representa el tipo d
 - Nombre del tipo de servicio
 
 ## Proveedor:
-Esta entidad representa cada una de las empresas que abastecen a ReparaTodo de herramientas y/o repuestos. Los proveedores abastecen el inventario de herramientas y/o repuestos. Sus atributos son los siguientes:
+Esta entidad **primaria** representa cada una de las empresas que abastecen a ReparaTodo de herramientas y/o repuestos. Los proveedores abastecen el inventario de herramientas y/o repuestos. Sus atributos son los siguientes:
 - NIT de proveedor (Clave primaria)
 - Número de cuenta de proveedor
 - Dirección de proveedor
