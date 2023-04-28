@@ -21,8 +21,12 @@ Una de las mayores dificultades al momento de trabajar con el programa de inteli
 # Soluciones y Estrategias
 Ante el reto de hacer 50 inserts por cada tabla, decidimos usar 2 métodos distintos para esta labor. El primer método consistía en generar hasta 20 inserts aproximadamente por consulta. Sin embargo, este método tomaba tiempo. El segundo método consistió en usar una aplicación mediadora: conseguimos los resultados de una forma distinta, pidiéndole tablas de datos, en lugar de la estructura "INSERT INTO *table* ...", de la siguiente forma:
   
-[Foto proceso]
-  
+
+### Entrada y salida
+![image](https://user-images.githubusercontent.com/93087966/235197765-9e82bc2c-e984-4df5-9bac-a02554fd9f0e.png)
+![image](https://user-images.githubusercontent.com/93087966/235197881-a5a43686-f8a5-4267-85b5-e0f0c22144a5.png)
+
+
 De modo que las salidas proporcionadas por el programa las usamos para generar la inserción de los datos por medio de otro sitio web, el cual retorna instrucciones de inserts a partir de datos proporcionados en forma de tabla.
 
 Link de sitio web auxiliar: https://tableconvert.com/sql-generator
