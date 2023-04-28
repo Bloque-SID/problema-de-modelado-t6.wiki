@@ -1,0 +1,14 @@
+# Caso de estudio: Repara Todo
+
+“Repara Todo” es una empresa de reparación de dispositivos electrónicos (mayormente celulares) que lleva a cabo el registro de sus operaciones mediante el uso del software “Excel” de Microsoft. La empresa está creciendo últimamente y requiere de una base de datos para almacenar la información vinculada a las reparaciones de dispositivos, la compra de repuestos para dispositivos y el inventario del trabajo en proceso o terminado y de implementos (herramientas, repuestos). La siguiente información alude a la forma en que estos procesos se dan y la información que debe registrarse de cada uno:
+ 
+## Reparaciones de dispositivos (Encargo):
+En el momento en el que un cliente llega al local, si se determina que el dispositivo tiene algún arreglo, es necesario guardar ciertos datos personales para mantener contacto con el cliente y tener esta información en cuenta para futuras reparaciones. Se le solicita al cliente: el nombre, apellidos, teléfono, correo electrónico y dirección de domicilio. Además de los datos personales, se registra la fecha y hora en que se deja el dispositivo en el local. De este último se registra la marca, el modelo, número de serie, los datos de las reparaciones que requiere el dispositivo. Se registra, además, el costo total de la reparación y, finalmente, el identificador único de cada reparación.  
+
+## Compra de suministros y herramientas:
+Para llevar a cabo las reparaciones por encargo de los dispositivos, se necesitarán herramientas y suministros específicos, como destornilladores, pantallas, pinzas, baterías, etc. La empresa tiene varios proveedores, y, de acuerdo con la tenencia (o no) de los insumos, así mismo se seleccionará algún proveedor en particular para la compra. De cada proveedor se lleva registro de los suministros que proporciona a la empresa (solo aquellos que han sido adquiridos hasta el momento). Adicionalmente, la empresa registra la siguiente información sobre los proveedores: NIT, nombre de empresa proveedora, número de cuenta bancaria para hacer los pagos, dirección, ciudad y teléfono de contacto. El registro de cada compra contiene el nombre de la empresa proveedora, NIT, fecha de compra de insumos, valor total de la compra y listado de productos comprados, que a su vez contiene nombre de insumo, código único, costo de adquisición y cantidad de unidades.
+ 
+## Inventario de herramientas y suministros:
+Este inventario se actualiza cuando varía la cantidad de insumos disponibles, ya sea por compras, usos, o desgaste. Luego de recibir los suministros por parte de los proveedores, se guarda de cada insumo: el nombre, código, estado (Buen estado, dañado), descripción, cantidad disponible. Los insumos se catalogan por categorías a criterio de la empresa.
+
+El anterior ejemplo es original de los estudiantes
